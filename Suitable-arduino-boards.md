@@ -6,8 +6,7 @@
     <th colspan="2">Format</th>
     <th>Host interface</th>
     <th colspan="4"></th>
-    <th colspan="4">I/O</th>
-    <th></th>
+    <th colspan="5">I/O</th>
     <th>Interfaces</th>
     <th>Notes</th>
   </tr>
@@ -28,7 +27,7 @@
     <td>Digital I/O with pwm (pins)</td>
     <td>Analog input (pins)</td>
     <td>Analog output (pins)</td>
-    <td></td>
+    <td>Total I/O pins</td>
     <td></td>
     <td></td>
   </tr>
@@ -128,23 +127,23 @@
     <td></td>
   </tr>
   <tr>
+    <td>Digispark</td>
+    <td>ATtiney85</td>
+    <td>20 MHz</td>
     <td></td>
     <td></td>
     <td></td>
+    <td>5</td>
+    <td>8 (2 used for bootloader)</td>
+    <td>0.512</td>
+    <td>0.512<br></td>
     <td></td>
+    <td>3</td>
     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>4</td>
+    <td>6</td>
+    <td>I2C, SPI (vis USI)</td>
+    <td>CC_BY_SA 3.0<br>https://s3.amazonaws.com/digistump-resources/files/97a1bb28_DigisparkSchematic.pdfhttps://s3.amazonaws.com/digistump-resources/files/3a5187f5_digispark_sources.zip<br></td>
   </tr>
   <tr>
     <td></td>
@@ -319,3 +318,7 @@
   </tr>
 </tbody>
 </table>
+
+http://www.atmel.com/Images/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf
+https://content.arduino.cc/assets/Nano-Every_processor-48-pin-Data-Sheet-megaAVR-0-series-DS40002016B.pdf
+http://ww1.microchip.com/downloads/en/devicedoc/atmel-42363-sam-d11_datasheet.pdf
