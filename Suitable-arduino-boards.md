@@ -319,6 +319,15 @@
 </tbody>
 </table>
 
+
+## Important links:
+
+- Arduino [Modifier keys](https://www.arduino.cc/reference/en/language/functions/usb/keyboard/keyboardmodifiers/)
+- Arduino [Keyboard Functions](https://www.arduino.cc/reference/en/language/functions/usb/keyboard/)
+- Arduino [Mouse Functions](https://www.arduino.cc/reference/en/language/functions/usb/mouse/)
+- [Fusion 360 Keyboard Shortcuts](https://www.autodesk.com/shortcuts/fusion-360)
+
+## Datasheets
 http://www.atmel.com/Images/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf
 https://content.arduino.cc/assets/Nano-Every_processor-48-pin-Data-Sheet-megaAVR-0-series-DS40002016B.pdf
 http://ww1.microchip.com/downloads/en/devicedoc/atmel-42363-sam-d11_datasheet.pdf
