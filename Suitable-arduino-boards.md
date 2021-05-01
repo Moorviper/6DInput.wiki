@@ -4,9 +4,10 @@
     <th>Name</th>
     <th colspan="2">Processor</th>
     <th colspan="2">Format</th>
-    <th colspan="2">Host interface</th>
+    <th>Host interface</th>
     <th colspan="4"></th>
     <th colspan="4">I/O</th>
+    <th></th>
     <th>Interfaces</th>
     <th>Notes</th>
   </tr>
@@ -19,7 +20,6 @@
     <td></td>
     <td>Dimensions</td>
     <td></td>
-    <td></td>
     <td>Voltage</td>
     <td>Flash (KB)</td>
     <td>EPROM (KB)</td>
@@ -30,6 +30,7 @@
     <td>Analog output (pins)</td>
     <td></td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>Leonardo</td>
@@ -37,8 +38,8 @@
     <td>16 MHz</td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>USB 32U4</td>
+    <td>5V</td>
     <td></td>
     <td></td>
     <td></td>
@@ -55,15 +56,15 @@
     <td>ATmega32U4 (8-bit)</td>
     <td>16 MHz</td>
     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>48 x 19 mm</td>
+    <td>USB 32U4</td>
+    <td>5V</td>
+    <td>32 (4 used for bootloader)</td>
+    <td>1</td>
+    <td>2.5</td>
+    <td>20</td>
+    <td>7</td>
+    <td>12</td>
     <td></td>
     <td></td>
     <td></td>
@@ -91,21 +92,21 @@
   <tr>
     <td>Nano Every</td>
     <td>ATmega4809 (8-bit)</td>
+    <td>20 MHz</td>
     <td></td>
-    <td></td>
-    <td>45 x 18</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>45 x 18 mm</td>
+    <td>Mini-USB</td>
+    <td>5V</td>
     <td>48</td>
     <td>0,256</td>
     <td>6</td>
     <td>12</td>
     <td>5</td>
-    <td>7</td>
+    <td>8</td>
     <td>1</td>
-    <td>Mini-B USB, I2C,SPI</td>
-    <td>has DAC</td>
+    <td></td>
+    <td>UART, I2C,SPI</td>
+    <td></td>
   </tr>
   <tr>
     <td></td>
@@ -318,10 +319,3 @@
   </tr>
 </tbody>
 </table>
-
-
-
-
-
-
-http://ww1.microchip.com/downloads/en/devicedoc/atmel-42363-sam-d11_datasheet.pdf
