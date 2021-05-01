@@ -70,22 +70,22 @@
     <td></td>
   </tr>
   <tr>
+    <td>PISKEY ATTO</td>
+    <td>ATmega32U4 (8-bit)</td>
     <td></td>
     <td></td>
+    <td>12.7 x 20.32 mm</td>
+    <td>USB 32U4</td>
+    <td>5V</td>
+    <td>32 (maybe also 4 used for bootloader???)</td>
+    <td>1</td>
+    <td>2.5</td>
+    <td>11</td>
+    <td>4</td>
+    <td>4</td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>USART/SPI/12C</td>
     <td></td>
   </tr>
   <tr>
